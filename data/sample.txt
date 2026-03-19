@@ -1,0 +1,10 @@
+This is a sample text file for stream reading drills.
+It contains multiple lines of text.
+Each line can be read as a chunk by the stream.
+You can use this file in Drill 4 Part D.
+This demonstrates how streams work with larger files.
+In production, files can be gigabytes in size.
+Streams don't load everything into memory at once.
+They read in chunks and emit data events.
+This is how Node.js handles large files efficiently.
+Understanding streams is critical for building scalable servers.
